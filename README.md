@@ -1,6 +1,6 @@
-# Hey There! 👋
+# hi, im krithi 👋
 
-I'm **Krithi**, a final-year B.Tech student in Electronics and Computer Engineering at SRM Institute of Science and Technology, exploring the intersection of **AI/ML**, **software engineering**, and **embedded systems**. I love building end-to-end systems — from training neural networks and deploying REST APIs, to wiring up microcontrollers and making hardware talk to software. I'm curious about how intelligent systems learn, how reliable systems are engineered, and how the two can come together to solve real-world problems. At heart, I'm a builder who learns by doing — turning ideas into working prototypes, one project at a time.
+Im a final-year B.Tech student in Electronics and Computer Engineering at SRM Institute of Science and Technology, exploring the intersection of **AI/ML**, **software engineering**, and **embedded systems**. I love building end-to-end systems — from training neural networks and deploying REST APIs, to wiring up microcontrollers and making hardware talk to software. I'm curious about how intelligent systems learn, how reliable systems are engineered, and how the two can come together to solve real-world problems. At heart, I'm a builder who learns by doing — turning ideas into working prototypes, one project at a time.
 
 ---
 
@@ -101,4 +101,4 @@ I'm **Krithi**, a final-year B.Tech student in Electronics and Computer Engineer
 
 ---
 
-⭐ *"Build. Break. Learn. Repeat."*
+*"Built with ☕ and code."*
